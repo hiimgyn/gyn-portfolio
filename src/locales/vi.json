@@ -46,8 +46,8 @@
         "text": "Hơn bốn năm làm .NET và SQL, cùng các dự án bên dưới. Tôi đánh giá được tính khả thi sớm vì tôi cũng viết code."
       }
     ],
-    "projectsTitle": "Sáu thứ tôi làm và vận hành",
-    "projectsLead": "Ngoài công việc chính, tôi tự thiết kế, xây dựng và phát hành công cụ của mình: một audio plugin host, hai game chạy trên trình duyệt, một công cụ quản lý dự án, một bộ rule việt hoá game cho AI và một gói extension cho app đọc truyện.",
+    "projectsTitle": "Tám thứ tôi làm và vận hành",
+    "projectsLead": "Ngoài công việc chính, tôi tự thiết kế, xây dựng và phát hành công cụ của mình: một audio plugin host, ba game chạy trên trình duyệt, một công cụ quản lý dự án, một nền tảng nhân sự, một bộ rule việt hoá game cho AI và một gói extension cho app đọc truyện.",
     "moreTitle": "Còn gì trên trang này",
     "more": {
       "about": {
@@ -101,6 +101,16 @@
       ],
       "alt": "Sảnh GFGames: phần đầu trang phía trên danh sách game đối kháng"
     },
+    "gigo": {
+      "kind": "Game trình duyệt · TypeScript + Three.js",
+      "description": "Cờ vây, cờ vua, cờ tướng và caro trên bàn 3D, mỗi môn có AI riêng chạy ngay trên trình duyệt. Mời bạn bè bằng một đường link, hoặc học luật từ con số 0.",
+      "points": [
+        "Bốn AI trong Web Worker: MCTS cho cờ vây, alpha-beta cho các môn còn lại",
+        "Phòng online đồng bộ trực tiếp, có khán giả, Elo và xem lại từng nước",
+        "Bộ cờ vua 3D điêu khắc, mỗi quân một kiểu kết liễu, kèm chế độ 2D nhẹ máy"
+      ],
+      "alt": "GIGO: thế khai cuộc Ruy López trên bàn cờ vua gỗ 3D"
+    },
     "gpm": {
       "kind": "Ứng dụng web · Next.js + Postgres",
       "description": "Bảng công việc theo tuần, tài liệu dự án và báo cáo tuần gửi khách cho các đội chạy nhiều dự án cùng lúc. Dán một báo cáo dài, AI chuyển thành cập nhật công việc.",
@@ -110,6 +120,16 @@
         "Claude đọc tiến độ và cập nhật công việc qua MCP"
       ],
       "alt": "Trang giới thiệu GPM Hub"
+    },
+    "stellora": {
+      "kind": "SaaS nhân sự · NestJS + React + Expo",
+      "description": "Phần mềm nhân sự cho doanh nghiệp Việt: hồ sơ nhân viên, chấm công và ca, nghỉ phép và duyệt đơn, lương và phiếu lương. Một bản cài phục vụ nhiều doanh nghiệp, mỗi nơi một database và tên miền riêng, cùng một app mobile chung.",
+      "points": [
+        "Mỗi doanh nghiệp một database, subdomain hoặc tên miền riêng",
+        "Chấm công GPS một chạm trên mobile, đồng bộ máy chấm công ZKTeco qua LAN",
+        "Công thức lương an toàn, xuất AMIS và trợ lý AI qua MCP"
+      ],
+      "alt": "Trang giới thiệu Stellora: cảnh hạt hình ngôi sao mặt trời bên cạnh tiêu đề"
     },
     "viethoa": {
       "kind": "Agent Skill · plugin Claude Code",

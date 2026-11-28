@@ -46,8 +46,8 @@
         "text": "Over four years of .NET and SQL, plus the projects below. I can judge feasibility early because I write the code too."
       }
     ],
-    "projectsTitle": "Six things I build and run",
-    "projectsLead": "Outside the day job I design, build and ship my own tools: an audio plugin host, two browser games, a project tracker, an AI localisation ruleset and a reader extension pack.",
+    "projectsTitle": "Eight things I build and run",
+    "projectsLead": "Outside the day job I design, build and ship my own tools: an audio plugin host, three browser games, a project tracker, an HR platform, an AI localisation ruleset and a reader extension pack.",
     "moreTitle": "More on this site",
     "more": {
       "about": {
@@ -101,6 +101,16 @@
       ],
       "alt": "GFGames lobby: the hero above the list of fighting games"
     },
+    "gigo": {
+      "kind": "Browser game · TypeScript + Three.js",
+      "description": "Go, chess, xiangqi and gomoku on 3D boards, each with its own AI running in the browser. Invite a friend with a link, or learn the rules from zero.",
+      "points": [
+        "Four AIs in a Web Worker: MCTS for Go, alpha-beta for the rest",
+        "Online rooms with live sync, spectators, Elo and move-by-move replays",
+        "Sculpted 3D chess set, a finishing blow per piece, and a light 2D mode"
+      ],
+      "alt": "GIGO: a Ruy López position on the lacquered wooden 3D chess board"
+    },
     "gpm": {
       "kind": "Web app · Next.js + Postgres",
       "description": "Weekly task boards, project docs and client-ready weekly reports for teams running many projects at once. Paste a long report and AI turns it into task updates.",
@@ -110,6 +120,16 @@
         "Claude reads progress and updates tasks over MCP"
       ],
       "alt": "GPM Hub landing page"
+    },
+    "stellora": {
+      "kind": "HR SaaS · NestJS + React + Expo",
+      "description": "HR software for Vietnamese companies: staff records, attendance and shifts, leave and approvals, payroll and payslips. One install serves many companies, each with its own database and domain, and one mobile app serves them all.",
+      "points": [
+        "A database, subdomain or custom domain per company",
+        "One-tap GPS clock-in on mobile, ZKTeco time clocks synced over LAN",
+        "Safe payroll formulas, AMIS export and an AI assistant over MCP"
+      ],
+      "alt": "Stellora landing page: the sun-star particle scene beside the headline"
     },
     "viethoa": {
       "kind": "Agent Skill · Claude Code plugin",

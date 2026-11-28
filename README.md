@@ -8,7 +8,7 @@ Personal portfolio of Gyn Nguyen, Business Analyst with an engineering backgroun
 
 - **Home**: hero over a fixed full-screen three.js particle scene that morphs on scroll from a BPMN process (start event, tasks, exclusive gateway, end event) to a layered system diagram to a globe. Reduced-motion and no-WebGL fallbacks.
 - **How I work**: BPMN process modelling, system decomposition, requirements, data modelling, delivery/UAT.
-- **Projects**: ReLightHost, Animal Survivor, GFGames, GPM Hub (real screenshots), viet-hoa-game (AI game-localisation ruleset, private repo) and a VBook extension pack, each in a window-frame preview.
+- **Projects**: ReLightHost, Animal Survivor, GFGames, GIGO, GPM Hub, Stellora (real screenshots), viet-hoa-game (AI game-localisation ruleset, private repo) and a VBook extension pack, each in a window-frame preview.
 - **About**: profile, a sample user story with Gherkin criteria, toolkit, career timeline and earlier case studies.
 - **Tetris Lab**: Zen, Training (T-spin lessons) and Boss modes with SRS rotation.
 - **Contact** page and English / Vietnamese localisation.

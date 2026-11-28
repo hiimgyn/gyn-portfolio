@@ -37,6 +37,15 @@ export const PROJECTS = [
     ]
   },
   {
+    id: 'gigo',
+    title: 'GIGO',
+    image: '/img/gigo.jpg',
+    host: 'gigo.hiimgyn.cloud',
+    accent: '#22D3EE',
+    private: true,
+    links: [{ label: 'play', href: 'https://gigo.hiimgyn.cloud' }]
+  },
+  {
     id: 'gpm',
     title: 'GPM Hub',
     image: '/img/gpm.jpg',
@@ -46,6 +55,15 @@ export const PROJECTS = [
       { label: 'open', href: 'https://gpm.hiimgyn.cloud' },
       { label: 'source', href: `${GITHUB}/GProjectManager` }
     ]
+  },
+  {
+    id: 'stellora',
+    title: 'Stellora',
+    image: '/img/stellora.jpg',
+    host: 'stellora.hiimgyn.cloud',
+    accent: '#FACC15',
+    private: true,
+    links: [{ label: 'website', href: 'https://stellora.hiimgyn.cloud' }]
   },
   {
     id: 'viethoa',
